@@ -1,0 +1,70 @@
+.about-header {
+  margin-bottom: 32px;
+  border-left: 4px solid #e67e22;
+  padding-left: 16px;
+}
+
+.about-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.about-sub {
+  font-size: 14px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.about-card {
+  background-color: #181818;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.about-desc {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.8;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.about-item {
+  background-color: #181818;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 24px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.about-item:hover {
+  border-color: #e67e22;
+  transform: translateY(-2px);
+}
+
+.about-icon {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.about-item h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.about-item p {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.6;
+}

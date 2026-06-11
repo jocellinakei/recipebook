@@ -1,0 +1,24 @@
+.home-header {
+  margin-bottom: 32px;
+  border-left: 4px solid #e67e22;
+  padding-left: 16px;
+}
+
+.home-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.home-sub {
+  font-size: 14px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.home-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

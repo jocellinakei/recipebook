@@ -1,0 +1,137 @@
+.detail-notfound {
+  color: #888;
+  padding: 40px;
+  text-align: center;
+}
+
+.detail-back {
+  background: transparent;
+  border: 1px solid #333;
+  color: #aaa;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 32px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.detail-back:hover {
+  color: #fff;
+  border-color: #666;
+}
+
+.detail-hero {
+  display: flex;
+  gap: 36px;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.detail-image {
+  width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.detail-category {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #e67e22;
+}
+
+.detail-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.detail-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.badge {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+  color: #aaa;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.detail-desc {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.8;
+}
+
+.btn-detail {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  width: fit-content;
+  transition: opacity 0.2s, transform 0.1s;
+  margin-top: 8px;
+}
+
+.btn-detail:hover {
+  opacity: 0.85;
+  transform: scale(1.02);
+}
+
+.btn-detail-add {
+  background-color: #e67e22;
+  color: #fff;
+}
+
+.btn-detail-remove {
+  background-color: #333;
+  color: #aaa;
+  border: 1px solid #444;
+}
+
+.detail-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.detail-section {
+  background-color: #181818;
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.detail-section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e67e22;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-list {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 2;
+  padding-left: 20px;
+}

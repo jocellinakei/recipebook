@@ -1,0 +1,153 @@
+.favorites-header {
+  margin-bottom: 32px;
+  border-left: 4px solid #e67e22;
+  padding-left: 16px;
+}
+
+.favorites-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.favorites-sub {
+  font-size: 14px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 80px 0;
+  color: #555;
+  font-size: 16px;
+  line-height: 2;
+}
+
+.favorites-section {
+  margin-bottom: 40px;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #555;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.fav-card {
+  display: flex;
+  gap: 20px;
+  background-color: #181818;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #222;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fav-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.fav-card-tried {
+  opacity: 0.5;
+}
+
+.fav-image {
+  width: 130px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.fav-image-tried {
+  filter: grayscale(100%);
+}
+
+.fav-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.fav-category {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e67e22;
+}
+
+.fav-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 6px 0 4px;
+}
+
+.fav-title-tried {
+  text-decoration: line-through;
+  color: #555;
+}
+
+.fav-meta {
+  font-size: 13px;
+  color: #888;
+}
+
+.fav-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-tried {
+  background-color: #1db954;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.btn-tried:hover { opacity: 0.85; }
+
+.btn-untried {
+  background-color: #333;
+  color: #aaa;
+  border: 1px solid #444;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btn-untried:hover { opacity: 0.85; }
+
+.btn-delete {
+  background-color: transparent;
+  color: #555;
+  border: 1px solid #333;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.btn-delete:hover {
+  color: #e67e22;
+  border-color: #e67e22;
+}
